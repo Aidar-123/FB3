@@ -1,0 +1,55 @@
+.box {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    text-shadow: 4px 4px 0 rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+.box1 {
+    background: lightgreen;
+}
+
+.box2 {
+    background: lightskyblue;
+}
+
+.box3 {
+    background: plum;
+}
+
+.box4 {
+    background: grey;
+}
+
+.box5 {
+    background: darkgoldenrod;
+}
+
+.box6 {
+    background: orange;
+}
+
+.box7 {
+    background: lightcoral;
+}
+
+.box8 {
+    background: lightblue;
+}
+
+.box9 {
+    background: green;
+}
+
+.box10 {
+    background: lightseagreen;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    border: 10px solid mistyrose;
+    min-height: 100vh;
+    flex-direction: column;
+}
